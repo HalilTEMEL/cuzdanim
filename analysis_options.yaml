@@ -1,0 +1,11 @@
+# Statik analiz kuralları. Çalıştırmak için: flutter analyze
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    prefer_single_quotes: true
+    prefer_final_locals: true
+    unawaited_futures: true # beklenmeyen Future'lar bilinçli olarak işaretlensin
+    avoid_print: true
+    sort_child_properties_last: true
+    use_super_parameters: true

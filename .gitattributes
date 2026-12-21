@@ -1,0 +1,6 @@
+# Satır sonları her işletim sisteminde tutarlı olsun
+* text=auto eol=lf
+*.png binary
+*.ttf binary
+*.ico binary
+*.bat text eol=crlf

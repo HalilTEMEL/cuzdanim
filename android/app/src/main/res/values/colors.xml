@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Uygulamanın krem arka planı (lib/theme.dart: AppColors.background) -->
+    <color name="launch_background">#F7F3EC</color>
+	<color name="ic_launcher_background">#1D4A39</color>
+</resources>
